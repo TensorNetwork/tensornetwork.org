@@ -226,6 +226,14 @@
   on a particular feature space discretization.
   Then, this tensor train is further optimized with Riemannian conjugate gradient descent.
 
+* <a href="https://github.com/QBoard-public/ttnumpy">TTNumPy</a> (Python)<br/>
+  A general-purpose tensor-train library for classical numerical problems.
+  It treats problems such as linear systems, interpolation of black-box functions and integration
+  as optimization over tensor trains (MPS) and tensor-train matrices (MPO).
+  It is built on NumPy and SciPy alone. In particular,
+  it includes rank-adaptive linear solvers (AMEn) and tensor cross interpolation.
+  <a href="https://qboard-public.github.io/ttnumpy/">Documentation</a> is available.
+
 * <a href="https://github.com/oseledets/ttpy">ttpy</a> (Python)<br/>
   Same as <a href="https://github.com/oseledets/TT-Toolbox">TT-Toolbox</a>
   but in Python.
